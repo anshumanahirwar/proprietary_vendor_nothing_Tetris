@@ -236,6 +236,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Tetris/proprietary/vendor/etc/gralloc/gpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu.xml \
     vendor/nothing/Tetris/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
     vendor/nothing/Tetris/proprietary/vendor/etc/init.insmod.mt6878.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6878.cfg \
+    vendor/nothing/Tetris/proprietary/vendor/etc/init/android.hardware.biometrics.face-service.noth.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face-service.noth.rc \
     vendor/nothing/Tetris/proprietary/vendor/etc/init/android.hardware.gatekeeper-service.trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service.trustonic.rc \
     vendor/nothing/Tetris/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
     vendor/nothing/Tetris/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc \
@@ -355,7 +356,6 @@ PRODUCT_PACKAGES += \
     libGLES_mali \
     android.hardware.audio@7.1-impl-mediatek \
     android.hardware.gnss-impl-mediatek \
-    android.hardware.soundtrigger3-impl \
     audio.primary.mediatek \
     fingerprint.mt6878 \
     gps.default \
@@ -374,9 +374,6 @@ PRODUCT_PACKAGES += \
     sensors.dynamic_sensor_hal \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
-    vendor.mediatek.hardware.audio-impl \
-    vendor.mediatek.hardware.bluetooth.audio@2.1-impl \
-    vendor.mediatek.hardware.bluetooth.audio@2.2-impl \
     vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice_aidl@1.0-impl \
     vendor.mediatek.hardware.camera.isphal_aidl@1.0-impl \
@@ -419,7 +416,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_night_video \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
-    libaudio_aidl_conversion_common_ndk-v34 \
     libaudio_param_parser-vnd \
     libaudiocompensationfilter_vendor \
     libaudiocompensationfilterc \
@@ -436,7 +432,6 @@ PRODUCT_PACKAGES += \
     libawinicsmartpaparse \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
-    libbluetooth_audio_session_mediatek \
     libbluetooth_mtk \
     libbluetooth_mtk_pure \
     libbt-vendor \
@@ -452,6 +447,7 @@ PRODUCT_PACKAGES += \
     libcamalgo.utility \
     libcamalgo.vsdofUtil \
     libcamalgo.warp \
+    libcamera2ndk_vendor-v33 \
     libcarrierconfig \
     libccci_util \
     libcmdl \
@@ -619,6 +615,7 @@ PRODUCT_PACKAGES += \
     libspeechparser_vendor \
     libst_ns_models \
     libstagefright_bufferqueue_helper-bp2a \
+    libstfaceunlockppl \
     libstmobile_rater \
     libstorage_otp \
     libsysenv \
@@ -1040,9 +1037,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apmonitor@2.0 \
     vendor.mediatek.hardware.apuware.apusys-V3-ndk \
     vendor.mediatek.hardware.apuware.utils@2.0_vendor \
-    vendor.mediatek.hardware.audio@6.1 \
     vendor.mediatek.hardware.audio@8.1 \
-    vendor.mediatek.hardware.bluetooth.audio-V1-ndk_vendor \
     vendor.mediatek.hardware.camera.aovservice-V2-ndk \
     vendor.mediatek.hardware.camera.atms-V1-ndk \
     vendor.mediatek.hardware.camera.atms@1.0 \
@@ -1062,7 +1057,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.gnss-V1-ndk \
     vendor.mediatek.hardware.gnss.batching-V1-ndk \
     vendor.mediatek.hardware.lbs-V1-ndk \
-    vendor.mediatek.hardware.lbs@1.0 \
     vendor.mediatek.hardware.mdmonitor-V1-ndk \
     vendor.mediatek.hardware.mmagent-V1-ndk \
     vendor.mediatek.hardware.mmagent@1.0 \
@@ -1092,7 +1086,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mtkradioex.smartratswitch-V1-ndk \
     vendor.mediatek.hardware.mtkradioex.voice-V1-ndk \
     vendor.mediatek.hardware.netdagent-V1-ndk \
-    vendor.mediatek.hardware.netdagent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent-V1-ndk \
     vendor.mediatek.hardware.neuropilot.agent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.1 \
@@ -1184,6 +1177,7 @@ PRODUCT_PACKAGES += \
     mediatek-ims-extension-plugin \
     mediatek-telephony-base \
     CommandService.xml \
+    android.hardware.biometrics.face-service.noth.xml \
     android.hardware.gatekeeper-service.trustonic.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.security.keymint-service.trustonic.xml \
@@ -1210,6 +1204,7 @@ PRODUCT_PACKAGES += \
     conninfra_loader \
     fuelgauged \
     fuelgauged_nvram \
+    android.hardware.biometrics.face-service.noth \
     android.hardware.gatekeeper-service.trustonic \
     android.hardware.gnss-service.mediatek \
     android.hardware.graphics.composer@3.2-service \
@@ -1247,6 +1242,8 @@ PRODUCT_PACKAGES += \
     thermal_core \
     volte_clientapi_ua \
     volte_rcs_ua \
+    wmt_launcher \
+    wmt_loader \
     vtservice
 
 PRODUCT_PACKAGES += \
