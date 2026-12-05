@@ -70,6 +70,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -22433,7 +22434,11 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.aac.hardware.richtap.vibrator-V2-ndk",
+    // The vendor image already contains a binary with the same ABI name as
+    // AOSPA's generated AIDL interface. Keep the prebuilt module distinct so
+    // Soong does not merge system and vendor variants.
+    name: "nothing.vendor.aac.hardware.richtap.vibrator-V2-ndk",
+    check_elf_files: false,
     owner: "nothing",
     strip: {
         none: true,

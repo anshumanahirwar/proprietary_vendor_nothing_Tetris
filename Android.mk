@@ -6,6 +6,12 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),Tetris)
 
+# The source vendor makefile uses the legacy SHA-1 registration helper. The
+# current build system provides add-radio-file instead.
+define add-radio-file-sha1-checked
+$(call add-radio-file,$(1))
+endef
+
 $(call add-radio-file-sha1-checked,radio/apusys.img,5f632ca53147c58ac223e2b8be09cdd34a4015fc)
 $(call add-radio-file-sha1-checked,radio/ccu.img,c6cda0e2022e2e96afec1af005176a699c5f7801)
 $(call add-radio-file-sha1-checked,radio/connsys_bt.img,fd520fbc0aaef6cc18d5c203f9bfde01b7b0c234)

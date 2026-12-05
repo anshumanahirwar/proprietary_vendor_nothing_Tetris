@@ -1034,7 +1034,7 @@ PRODUCT_PACKAGES += \
     mtk_lbs_service-impl \
     libaudiopreprocessing_mtk \
     libspatializer \
-    vendor.aac.hardware.richtap.vibrator-V2-ndk \
+    nothing.vendor.aac.hardware.richtap.vibrator-V2-ndk \
     vendor.hardware.light-V1-ndk \
     vendor.mediatek.hardware.apmonitor-V1-ndk \
     vendor.mediatek.hardware.apmonitor@2.0 \
